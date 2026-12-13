@@ -68,6 +68,7 @@ modules:
         - rpmdevtools
         - rpmrebuild
         - scx-scheds
+        - steam
         - smartmontools
         - sshfs
         - uxplay
