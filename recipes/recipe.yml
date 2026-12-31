@@ -24,6 +24,8 @@ modules:
   # add repos
   - type: dnf  
     repos:
+      enable:
+        - updates-testing
       files: 
         - https://packages.microsoft.com/yumrepos/vscode/config.repo
       copr:
@@ -39,6 +41,9 @@ modules:
       nonfree: rpmfusion
 
   - type: dnf 
+    repos:
+      enable:
+        - updates-testing
     install:
       packages:
         - adw-gtk3-theme
